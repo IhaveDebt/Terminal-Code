@@ -1,9 +1,9 @@
-import os
-import random
-import string
-import requests
-import speedtest
-from datetime import datetime
+import os,
+import random,
+import string,
+import requests,
+import speedtest,
+from datetime import datetime,
 
 # --- Internet Speed Test ---
 def internet_speed_test():
